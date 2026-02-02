@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools >= 61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "passlocker-tk"
+version = "1.0.0"
+description = "Password Encryption GUI"
+authors = [
+    { name = "Chris Lee", email = "github@chrislee.dhs.org" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "CC-BY-NC-SA-4.0" }
+keywords = ["encryption", "passwords", "security"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Topic :: Utilities",
+    "Programming Language :: Python :: 3 :: Only"
+]
+dependencies = [
+    "passlocker >= 1.0.2",
+    "customtkinter >= 5.2.2",
+    "py-debounce >= 0.1.2"
+]
+
+[license]
+license = "CC-BY-NC-SA-4.0"
+license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/chrislee35/passlocker-tk"
+
+[tool.setuptools]
+packages = { find = {} }
+
+[project.scripts]
+passlocker-tk = "passlocker_tk.__main__:main"
+
+[project.optional-dependencies]
+dev = [
+    "build",
+    "twine",
+    "black",
+    "ruff",
+    "setuptools"
+]
+
